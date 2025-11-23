@@ -29,7 +29,7 @@ This project includes a `Dockerfile` and `cloudbuild.yaml` for easy deployment t
 1. **Open Google Cloud Shell** in your browser.
 2. **Clone this repository**:
    ```bash
-   git clone https://github.com/vaduvanathan/village_microcredit.git
+   git clone https://github.com/subramaniyam203/village_microcredit.git
    cd village_microcredit
    ```
 3. **Submit the build**:
